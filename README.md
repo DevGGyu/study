@@ -30,3 +30,6 @@
 - [`spring/spring-core.md`](spring/spring-core.md) — 백기선의 스프링 프레임워크 핵심 기술
 - [`spring/spring-web-mvc.md`](spring/spring-web-mvc.md) — 백기선의 스프링 웹 MVC
 - [`spring/spring-data-jpa.md`](spring/spring-data-jpa.md) — 백기선의 스프링 데이터 JPA
+
+## Marketing (별도 원격 저장소)
+- `marketing/` — Lenny's Podcast Transcripts (`dushaobindoudou/Lenny-s-Podcast-Transcripts-Archive`, `.gitignore`로 분리 관리)
